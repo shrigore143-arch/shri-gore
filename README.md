@@ -1,2 +1,3 @@
-# shri-gore
-This is my first git hub repository
+# shri codebase
+This is my first Git Repository
+author--Shri Gore
